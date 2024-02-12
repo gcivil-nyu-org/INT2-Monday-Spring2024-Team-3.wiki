@@ -29,7 +29,7 @@ Users can see recommend event in homepage.
 * As a user, I want to see recent available events when I enter the homepage.     
 * As a user, I want to have a personalized recommendation system that can feed events based on my preferences and history.  
 ### Search and Browse Events - Admin, User
-Users can find restaurants by using filter, such as keyword cast or.  
+Users can find events by using filter, such as keyword cast or other.  
 * As a user, I want to be able to search for an event by keyword  
 * As a user, I want to be able to search for an event by cast  
 * As a user, I want to be able to save my search history so that I can quickly access previously searched items and tailor my browsing experience accordingly during future visits.  
