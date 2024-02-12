@@ -3,19 +3,16 @@ Welcome to the INT2-Monday-Spring2024-Team-3 wiki!
 ![high_level_diagram1](https://github.com/gcivil-nyu-org/INT2-Monday-Spring2024-Team-3/assets/143768899/36d0a24f-33e6-4554-8f2c-a7725e4b6e50)
 
 ## Epics & User Stories
-User Management - Admin
+### User Management - Admin
+### Moderating Reviews - Admin
+### Account Registration and Management - User
 
-Moderating Reviews - Admin
-
-Account Registration and Management - User
-
-Homepage and Recommendation - Admin, User
-
+### Homepage and Recommendation - Admin, User
 As a user, I want to see recent available events when I enter the homepage
 
 As a user, I want to have a personalized recommendation system that can feed events based on my preferences and history.
 
-Search and Browse Events - Admin, User
+### Search and Browse Events - Admin, User
 
 As a user, I want to be able to search for an event by keyword
 
@@ -36,13 +33,11 @@ As a user, I want to be able to see the result in the order of release and endin
 As a user, I want to be able to see the result filtered by discount availability
 
 As a user, I want to be able to search for other users by their usernames or NYU ID
-
-View, Rate and Review an event - Admin, User
+### View, Rate and Review an event - Admin, User
 
 As a user, I want to be able save an event to the “interested in” list as browsing the events
 
 As a user, I want to be able to browse all the events I’ve saved in the interest list
 
 As a user, I want to be able to remove an event from my interest list
-
-User Community - Admin, User
+### User Community - Admin, User
