@@ -15,7 +15,7 @@ This persona is our major clients. They are the NYU event explorers who use our 
 
 ## Epics & User Stories
 User Management - Admin. 
-admin to mange user to check  user action. 
+Admin to mange user to check  user action. 
 As a admin, i lock some user who break the rule. 
 As a admin, i suspend some user view who publish some inappropriate rule. 
 As a admin, i delet some inappropriate rule. 
@@ -25,7 +25,7 @@ As a user, I want to register an account using my NYU email address and a passwo
 As a user, I want to log in to the website using my NYU email and password.  
 As a user, I want to reset my password through email in case I forget it.  
 ### Homepage and Recommendation - Admin, User
-user can see recommend event in homepage.   
+Users can see recommend event in homepage.   
 As a user, I want to see recent available events when I enter the homepage.     
 As a user, I want to have a personalized recommendation system that can feed events based on my preferences and history.  
 ### Search and Browse Events - Admin, User
@@ -46,8 +46,8 @@ As a user, I want to be able save an event to the “interested in” list as br
 As a user, I want to be able to browse all the events I’ve saved in the interest list  
 As a user, I want to be able to remove an event from my interest list  
 ### User Community - Admin, User
-user can chat or create chat group and talking anrother another user, admin to check review.  
-As a user,I want to chat with another user.  
+Users can chat or create chat group and talking another another user, admin to check review.  
+As a user, I want to chat with another user.  
 As a user, i want to create a chat group and share with another user. 
-As a admin, i want to delet some user's rude and rancidity review. 
+As a admin, i want to delete some user's rude and rancidity review. 
 
