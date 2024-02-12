@@ -14,11 +14,11 @@ This persona is for platform moderators. They are essentially the super users. I
 This persona is our major clients. They are the NYU event explorers who use our websites to find their interests and meet with new people. As such, they have access to the epics including "Recommendation System", "Search and Browse Events", "View, Rate and Review events" and "User Community".
 
 ## Epics & User Stories
-### User Management - Admin.  
-Admin to mange user to check  user action.  
-As a admin, i lock some user who break the rule.   
-As a admin, i suspend some user view who publish some inappropriate review.     
-As a admin, i delet some inappropriate rule.   
+### User Management - Admin. 
+Admin to mange user to check  user action. 
+* As a admin, I want to lock the users who break the rule. 
+* As a admin, I want to suspend accounts that violate the community regulations. 
+* As a admin, I want to remove inappropriate comments in the review section. 
 ### Account Registration and Management - User
 Users can register their account using their email and password to access the website. They can also reset their password in case they forget it.
 As a user, I want to register an account using my NYU email address and a password I provide.  
