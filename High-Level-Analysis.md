@@ -48,6 +48,6 @@ Users can rating or review after the event end.
 ### User Community - Admin, User
 Users can chat or create chat group and talking another another user, admin to check review.  
 * As a user, I want to chat with another user.  
-* As a user, i want to create a chat group and share with another user. 
+* As a user, I want to be able to join a group chat of a show that I am interested in.
 * As a admin, i want to delete some user's rude and rancidity review. 
 
